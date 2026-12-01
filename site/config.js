@@ -18,9 +18,10 @@ window.ARACA_CONFIG = {
     // FOTOS DA INAUGURAÇÃO — pasta do Google Drive (Dia 01 e Dia 02).
     inauguracao: "https://drive.google.com/drive/folders/1VJwKc6IGA_eOLsAtH4EQSrhsivTo0pHw?usp=sharing",
 
-    // CARDÁPIO DIGITAL — PDF do cardápio completo (Google Drive).
+    // CARDÁPIO DIGITAL — PDF em formato de celular, hospedado aqui no site (site/cardapio.pdf).
+    // Para atualizar: troque o arquivo site/cardapio.pdf e publique.
     // Se ficar vazio, o botão volta a aparecer desativado com a etiqueta "Em breve".
-    cardapio:  "https://drive.google.com/file/d/1-i_QLi-HwoqO_i9vzPeqzrAEQHt6fiu7/view?usp=sharing",
+    cardapio:  "https://aracabeach-links.vercel.app/cardapio.pdf",
   },
 
   // Mensagens pré-preenchidas do WhatsApp
